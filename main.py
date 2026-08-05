@@ -1,0 +1,1 @@
+import functions #Start the app by importing functions.py
