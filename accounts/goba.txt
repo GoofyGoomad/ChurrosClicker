@@ -1,0 +1,48 @@
+goba
+0
+churros
+0
+first_click
+False
+hundred_clicks
+False
+magic_churros
+1
+name
+goba
+real_churros
+0
+thousand_clicks
+False
+total_cps
+0
+Cinammon Sugar
+0
+10
+Chocolate Dip
+0
+40
+Churros Duplicator
+0
+10
+Chef
+0
+100
+Auto Fryer
+0
+1000
+Churros Tree
+0
+10000
+Churros Bank
+0
+50000
+Planet of Churros
+0
+100000
+Quantam Churros Synthesiser
+0
+500000
+Churros Terminal
+0
+2000000

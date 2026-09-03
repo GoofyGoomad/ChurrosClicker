@@ -1,0 +1,64 @@
+butnuster96
+9
+churros
+9
+first_click
+True
+hundred_clicks
+False
+magic_churros
+1
+name
+butnuster96
+real_churros
+0
+thousand_clicks
+False
+total_cps
+0
+Cinammon Sugar
+0
+10
+Chocolate Dip
+0
+40
+Churros Duplicator
+0
+10
+Chef
+0
+100
+Auto Fryer
+0
+1000
+Churros Tree
+0
+10000
+Churros Bank
+0
+50000
+Planet of Churros
+0
+100000
+Quantam Churros Synthesiser
+0
+500000
+Churros Terminal
+0
+2000000
+White Chocolate Dip
+0
+31
+26
+Sliced Bananas
+4
+20
+15
+Strawberries
+0
+55
+45
+Chocolate Filled Churros
+0
+550
+500

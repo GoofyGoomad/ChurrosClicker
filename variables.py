@@ -12,8 +12,7 @@ class User:
     name = ""
     magic_churros = 1
     real_churros = 0
-    old_churros = 0
-    churros = 10000 # Set the initial value of the churros variable to 08
+    churros = 0 # Set the initial value of the churros variable to 08
     total_cps = 0
     
     """
@@ -29,7 +28,7 @@ class User:
         
         #User.old_churros = User.churros
         
-        User.churros = round(User.real_churros, 2)
+        #User.churros = round(User.real_churros, 2)
         churros_label.config(text=f"Churros: {User.churros}")
 
     def update_total_cps():
@@ -70,12 +69,25 @@ class ClickUpgrade:
         self.button.grid(row = grid_row_assigner, column = 5)
         self.button.configure(width=40, height=2)
         grid_row_assigner += 1
+    def update_text(self):
+        self.label.configure(text=f"{self.name} (Cost: {self.upgrade_cost} churros)")
+        self.button.configure(text=f"{self.level} - Buy {self.name}")
     def reset(self):
         self.level = 0
         print(self.level)
         print(self.c_amount)
         self.yields = (self.level * self.c_amount)
         self.button.config(text=f"{self.level} - Buy {self.name}")
+    def write_to_file(self, f):
+        f.write("\n" + str(self.name))
+        f.write("\n" + str(self.level))
+        f.write("\n" + str(self.upgrade_cost))
+    def grab_from_file(self, f):
+        click_upgrade_name =  f.readline()
+        self.level = int(f.readline())
+        self.upgrade_cost = int(f.readline())
+        
+        self.update_text()
 
 class AnAutoclicker:
     
@@ -131,9 +143,22 @@ class AnAutoclicker:
         self.button.grid(row = grid_row_assigner, column = 5)
         self.button.configure(width=40, height=2)
         grid_row_assigner += 1
+    def update_text(self):
+        self.label.configure(text=f"{self.name} (Cost: {self.upgrade_cost} churros)")
+        self.button.configure(text=f"{self.level} - Buy {self.name}")
     def reset(self):
         self.level = 0
         self.button.config(text=f"{self.level} - Buy {self.name}")
+    def write_to_file(self, f):
+        f.write("\n" + str(self.name))
+        f.write("\n" + str(self.level))
+        f.write("\n" + str(self.upgrade_cost))
+    def grab_from_file(self, f):
+        autoclicker_upgrade_name =  f.readline()
+        self.level = int(f.readline())
+        self.upgrade_cost = int(f.readline())
+        
+        self.update_text()
 
 class Stock:
     def __init__(self, name, buy_price, sell_price, dividend, volatility):
@@ -203,6 +228,23 @@ class Stock:
         churros_label.config(text=f"Churros: {User.churros}")
         
         window.after(5000, self.price_change)
+    def update_text(self):
+        self.stock_amount.configure(text = f"Amount Bought: {self.amount}")
+        self.buy_price_label.configure(text=f"Buy Price:{self.buy_price}")
+        self.sell_price_label.configure(text=f"Sell Price:{self.sell_price}")
+        churros_label.config(text=f"Churros: {User.churros}")
+    def write_to_file(self, f):
+        f.write("\n" + str(self.name))
+        f.write("\n" + str(self.amount))
+        f.write("\n" + str(self.buy_price))
+        f.write("\n" + str(self.sell_price))
+    def grab_from_file(self, f):
+        stock_name =  f.readline()
+        self.amount = int(f.readline())
+        self.buy_price = float(f.readline())
+        self.sell_price = float(f.readline())
+        
+        #self.update_text()
 
 #Click upgrades - Increase amount of churros earned per user click
 CinammonSugar = ClickUpgrade("Cinammon Sugar", 1, 0, 10)
@@ -222,3 +264,5 @@ WhiteChocDip = Stock("White Chocolate Dip", 20, 15, 0.1, 30)
 SlicedBananas = Stock("Sliced Bananas", 10, 5, 0.01, 70)
 Strawberries = Stock("Strawberries", 50, 40, 0.2, 10)
 ChocolateFilledChurros = Stock("Chocolate Filled Churros", 500, 450, 1, 100)
+
+print(ChurrosDuplicator)

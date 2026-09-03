@@ -19,7 +19,7 @@ window.wm_attributes("-fullscreen")
 
 account_button = Button(window, text="Account", command=a.account_popup)
 account_button.grid(row = 1, column = 1)
-save_progress_button = Button(window, text="Save progress")
+save_progress_button = Button(window, text="Save progress", command=a.save_progress)
 save_progress_button.grid(row = 1, column = 2)
 
 sacrifice_button = Button(window, text="Sacrifice Churros", command=f.sacrifice_popup)

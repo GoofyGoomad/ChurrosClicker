@@ -1,0 +1,96 @@
+cheese
+49
+churros
+49
+first_click
+True
+hundred_clicks
+True
+magic_churros
+1
+name
+cheese
+real_churros
+0
+thousand_clicks
+False
+total_cps
+0
+Cinammon Sugar
+0
+10
+Chocolate Dip
+0
+40
+Churros Duplicator
+0
+10
+Chef
+1
+120
+Auto Fryer
+0
+1000
+Churros Tree
+0
+10000
+Churros Bank
+0
+50000
+Planet of Churros
+0
+100000
+Quantam Churros Synthesiser
+0
+500000
+Churros Terminal
+0
+2000000
+amount
+0
+buy_price
+20
+dividend
+0.1
+name
+White Chocolate Dip
+sell_price
+15
+volatility
+30
+amount
+0
+buy_price
+10
+dividend
+0.01
+name
+Sliced Bananas
+sell_price
+5
+volatility
+70
+amount
+0
+buy_price
+50
+dividend
+0.2
+name
+Strawberries
+sell_price
+40
+volatility
+10
+amount
+0
+buy_price
+500
+dividend
+1
+name
+Chocolate Filled Churros
+sell_price
+450
+volatility
+100
