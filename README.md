@@ -22,3 +22,6 @@ It was made using tkinter and python.
 ## Development
 1. Clone the repository
 2. Run ```python main.py``` to run the game
+
+###AI Note
+No AI was used in this project.
